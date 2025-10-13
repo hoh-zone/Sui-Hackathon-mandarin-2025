@@ -20,8 +20,9 @@
 ## 参赛信息
 
 - [Pass Lending Treasury](https://github.com/zcy1024/pass-lending-treasury)
-- [PPT]()
-- [在线地址]()
+- [PPT](https://docs.google.com/presentation/d/1-_Q6P62YxgYt311D_BShMkk0WYZpyRk33r8-w2JWMps/edit?usp=sharing)
+- [演示视频](https://youtu.be/mFRH9ZZbBgo)
+- [在线地址](https://pass-lending-treasury.vercel.app/)
 
 ## 其他附加说明
 
