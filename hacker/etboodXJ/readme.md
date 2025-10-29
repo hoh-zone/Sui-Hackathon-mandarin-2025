@@ -36,3 +36,9 @@
 * 用户模块: 浏览、投票、购买、出售游戏资源。
 * 积分模块: 积分作为结算的依据，然后根据盈利比列进行发放。作者可发行自己的积分币，用来给读者粉丝福利换取<B>「观众期待值」</B>。
 
+# 比赛结果
+## 获奖情况
+https://mp.weixin.qq.com/s/lI7Oc5rRHahUf9xc8uoesA?scene=1&click_id=3
+
+## 获奖截图
+<img src="https://i.imgs.ovh/2025/10/29/7KXTZH.jpeg" alt="7KXTZH.jpeg" border="0">
